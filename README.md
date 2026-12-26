@@ -5,7 +5,6 @@
 
 [![Email](https://img.shields.io/badge/Email-abdulraufmaryam15%40gmail.com-D14836?style=for-the-badge)](mailto:abdulraufmaryam15@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maryam_Abdulrauf-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maryam-abdulrauf)
-
 </div>
 
 > [!IMPORTANT]
